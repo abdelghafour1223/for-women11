@@ -1,0 +1,6 @@
+{
+  "name": "WhatsApp Group Landing Page",
+  "description": "صفحة هبوط احترافية وسريعة للانضمام إلى مجموعة واتساب ودعم العملاء مباشرة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

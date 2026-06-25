@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-whatsapp-light: #25D366;
+  --color-whatsapp: #128C7E;
+  --color-whatsapp-dark: #075E54;
+  --color-whatsapp-chat: #DCF8C6;
+  
+  --font-cairo: var(--font-cairo), sans-serif;
+}
